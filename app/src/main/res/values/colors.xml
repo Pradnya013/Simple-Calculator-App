@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your desired colors -->
+    <color name="neon_green">#39FF14</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Specific shades for UI -->
+    <color name="dark_black">#121212</color>
+    <color name="button_dark_grey">#292929</color>
+    <color name="button_light_grey">#505050</color>
+    <color name="white_translucent">#A0FFFFFF</color>
+    <color name="yellow_accent">#FFD700</color> <!-- A vibrant yellow -->
+    <color name="light_green_button">#8BC34A</color> <!-- A slightly lighter green for contrast -->
+    <color name="neon_green_accent">#B6F500</color> <!-- NEW: Bright green accent for text/hints -->
+</resources>

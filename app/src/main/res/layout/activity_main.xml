@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/display_backgroung"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <!-- New Heading TextView: MY CALCULATOR -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:layout_marginBottom="19dp"
+        android:text="MY CALCULATOR"
+        android:fontFamily="serif-bold"
+        android:textColor="#000000"
+        android:textSize="36sp"
+        android:textStyle="italic"
+        android:textAlignment="center" />
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="20dp" />
+
+    <!-- Number 1 Input Field -->
+    <EditText
+        android:id="@+id/etNumber1"
+        style="@style/CalculatorInput"
+        android:hint="Number1"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:layout_marginBottom="15dp" />
+
+    <!-- Number 2 Input Field -->
+    <EditText
+        android:id="@+id/etNumber2"
+        style="@style/CalculatorInput"
+        android:hint="Number2"
+        android:textColor="@color/white"
+        android:textColorHint="@color/white"
+        android:backgroundTint="@color/black"
+        android:layout_marginBottom="15dp" />
+
+    <!-- Operator Buttons Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="30dp"
+        android:gravity="center_horizontal">
+
+        <!-- Operator Buttons Row 1 (+, -) -->
+        <LinearLayout
+            android:id="@+id/operatorRow1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:gravity="center">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdd"
+                style="@style/CalculatorButton.OperatorLightGreen"
+                android:text="+"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubtract"
+                style="@style/CalculatorButton.OperatorLightGreen"
+                android:text="-"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- Operator Buttons Row 2 (*, %) -->
+        <LinearLayout
+            android:id="@+id/operatorRow2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:gravity="center">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMultiply"
+                style="@style/CalculatorButton.OperatorYellow"
+                android:text="X"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPercent"
+                style="@style/CalculatorButton.OperatorYellow"
+                android:text="%"
+                android:layout_weight="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Result Display -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/tvResult"
+        style="@style/CalculatorResultDisplay"
+        android:text="Result"
+        android:hint="Result"
+        android:textColorHint="@color/neon_green"
+        android:textSize="35dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/black"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Calculate Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCalculate"
+        style="@style/CalculatorButton.Result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CALCULATE"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp" />
+
+</LinearLayout>

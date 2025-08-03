@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base style for all calculator buttons -->
+    <style name="BaseCalculatorButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">16dp</item> <!-- Slightly less rounded for a modern block look -->
+        <item name="android:textColor">@color/yellow_accent</item> <!-- Yellow text for all general buttons -->
+        <item name="android:gravity">center</item>
+        <item name="android:foreground">?attr/selectableItemBackgroundBorderless</item> <!-- Ripple effect -->
+        <item name="android:minHeight">70dp</item> <!-- Ensure good touch target size -->
+        <item name="backgroundTint">@color/black</item> <!-- Default button background to black -->
+        <item name="strokeWidth">2dp</item> <!-- ADDED: Stroke width for button border -->
+        <item name="strokeColor">@color/black</item> <!-- ADDED: Black border color for buttons -->
+    </style>
+
+    <!-- Style for Light Green Operators (+, -) - now black background, yellow text, black border -->
+    <style name="CalculatorButton.OperatorLightGreen" parent="BaseCalculatorButton">
+        <!-- These items can be removed if they are identical to BaseCalculatorButton,
+             but kept here for explicit override if you want to change them later. -->
+        <item name="android:backgroundTint">@color/black</item>
+        <item name="android:textColor">@color/yellow_accent</item>
+        <item name="strokeColor">@color/black</item>
+    </style>
+
+    <!-- Style for Yellow Operators (*, %) - now black background, yellow text, black border -->
+    <style name="CalculatorButton.OperatorYellow" parent="BaseCalculatorButton">
+        <!-- These items can be removed if they are identical to BaseCalculatorButton,
+             but kept here for explicit override if you want to change them later. -->
+        <item name="android:backgroundTint">@color/black</item>
+        <item name="android:textColor">@color/yellow_accent</item>
+        <item name="strokeColor">@color/black</item>
+    </style>
+
+    <!-- Style for the main Result Button - yellow background, black text, black border -->
+    <style name="CalculatorButton.Result" parent="BaseCalculatorButton">
+        <item name="android:backgroundTint">@color/yellow_accent</item>
+        <item name="android:textColor">@color/dark_black</item>
+        <item name="android:textSize">36sp</item>
+        <item name="cornerRadius">26dp</item> <!-- More rounded for the result button -->
+        <item name="strokeColor">@color/black</item>
+    </style>
+
+    <!-- Style for Input Fields (No changes needed here for button borders) -->
+    <style name="CalculatorInput" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/display_backgroung</item> <!-- Reusing display_background for frames -->
+        <item name="android:textColor">@color/neon_green</item>
+        <item name="android:textColorHint">@color/white_translucent</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:padding">15dp</item>
+        <item name="android:gravity">end</item>
+        <item name="android:inputType">numberDecimal|numberSigned</item> <!-- Allows decimal and negative numbers -->
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- Style for Result Display (No changes needed here for button borders) -->
+    <style name="CalculatorResultDisplay" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/display_backgroung</item>
+        <item name="android:textColor">@color/neon_green</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:padding">15dp</item>
+        <item name="android:gravity">end</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:text">"0"</item> <!-- Default text -->
+    </style>
+
+</resources>
